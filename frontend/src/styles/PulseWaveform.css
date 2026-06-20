@@ -1,0 +1,16 @@
+.pulse-waveform {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 60px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.pulse-bar {
+  width: 4px;
+  border-radius: var(--radius-full);
+  transition: height 90ms var(--ease-soft), background 300ms var(--ease-soft);
+  min-height: 6px;
+}

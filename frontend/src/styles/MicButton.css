@@ -1,0 +1,95 @@
+.mic-button-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mic-button {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: var(--turmeric-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lift);
+  transition: transform var(--duration-fast) var(--ease-soft), background var(--duration-fast);
+}
+
+.mic-button:hover:not(:disabled) {
+  transform: scale(1.05);
+  background: var(--turmeric-600);
+}
+
+.mic-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.mic-button.recording {
+  background: var(--mustard-400);
+}
+
+.mic-button.processing {
+  background: var(--clay-400);
+  cursor: wait;
+}
+
+.mic-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--mustard-400);
+  animation: ringPulse 1.8s var(--ease-soft) infinite;
+}
+
+.mic-ring.ring-2 {
+  animation-delay: 0.5s;
+}
+
+@keyframes ringPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+.mic-spinner {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 3px solid rgba(28, 26, 20, 0.18);
+  border-top-color: var(--soil-900);
+  animation: spin 900ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mic-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clay-400);
+  animation: labelFade 250ms var(--ease-soft);
+}
+
+@keyframes labelFade {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

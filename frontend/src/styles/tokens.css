@@ -1,0 +1,80 @@
+/* ===================================================================
+   BhoomiAI — Design Tokens
+   ===================================================================
+   Identity grounding: turmeric & soil, not generic SaaS terracotta.
+   The palette is pulled from things actually present in the brief's
+   world — dried turmeric powder, tilled black soil, neem leaf,
+   monsoon mustard fields, a mandi price board chalked in the evening.
+
+   Signature element: the "pulse line" — a voice waveform that reads
+   as both an audio visualizer AND a soil horizon line / EKG of a
+   field check-up. It is the one recurring motif everything else
+   stays quiet around.
+   =================================================================== */
+
+:root {
+  /* ---- Color: named, not generic ---- */
+  --soil-900: #1c1a14;        /* near-black tilled soil — primary dark */
+  --soil-700: #2b2720;        /* raised surfaces on dark */
+  --paper-100: #f6f0e4;       /* sun-bleached field-notebook paper */
+  --paper-50: #fbf8f0;        /* lightest surface */
+  --turmeric-500: #c76f3a;    /* dried turmeric / terracotta — primary accent */
+  --turmeric-600: #ab5a2a;    /* pressed/hover state */
+  --neem-500: #5b7553;        /* neem leaf green — secondary, "healthy" signal */
+  --neem-700: #3f5439;
+  --mustard-400: #e8b84b;     /* mustard flower gold — highlight / active state */
+  --mustard-600: #c89a2e;
+  --clay-400: #8a7f6a;        /* dried clay — muted text on light */
+  --clay-200: #c9c0ab;        /* hairlines, dividers on light */
+  --rust-500: #a8432f;        /* warning / disease-alert red-rust */
+  --sky-400: #6f93a8;         /* monsoon sky — weather accent, used sparingly */
+
+  /* ---- Type: roles, not defaults ---- */
+  --font-display: 'Fraunces', serif;       /* warm, sturdy, slightly humanist serif */
+  --font-body: 'Inter', sans-serif;        /* clean grotesk for clarity at small sizes */
+  --font-mono: 'JetBrains Mono', monospace; /* field-instrument data readouts */
+
+  /* ---- Type scale ---- */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+  --text-3xl: 3.5rem;
+
+  /* ---- Spacing ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ---- Radius: soft, hand-pressed rather than sharp corporate ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  /* ---- Motion ---- */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-medium: 400ms;
+  --duration-slow: 900ms;
+
+  /* ---- Shadow: warm, not generic gray ---- */
+  --shadow-card: 0 4px 24px -8px rgba(28, 26, 20, 0.18);
+  --shadow-lift: 0 12px 32px -12px rgba(28, 26, 20, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

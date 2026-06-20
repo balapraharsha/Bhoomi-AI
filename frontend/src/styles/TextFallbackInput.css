@@ -1,0 +1,42 @@
+.text-fallback {
+  display: flex;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 420px;
+}
+
+.text-fallback input {
+  flex: 1;
+  background: var(--soil-700);
+  border: 1px solid var(--clay-400);
+  border-radius: var(--radius-full);
+  padding: var(--space-3) var(--space-4);
+  color: var(--paper-100);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+}
+
+.text-fallback input::placeholder {
+  color: var(--clay-400);
+}
+
+.text-fallback input:focus {
+  border-color: var(--turmeric-500);
+}
+
+.text-fallback button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--mustard-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: opacity var(--duration-fast);
+}
+
+.text-fallback button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
