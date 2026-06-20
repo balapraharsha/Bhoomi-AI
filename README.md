@@ -320,4 +320,13 @@ in the demo:
 
 ---
 
-*Submitted by: [Your Full Name] | AI Assignment*
+# Author
+## 👨‍💻 Developed By
+
+**Bala Praharsha Mannepalli**  
+📧 [balapraharsha.m@gmail.com]  
+🔗 [LinkedIn](https://linkedin.com/in/mannepalli-bala-praharsha) | [GitHub](https://github.com/balapraharsha)  
+
+---
+
+
