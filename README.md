@@ -327,17 +327,6 @@ in the demo:
   out of scope for a web-based prototype demo.
 ---
  
-## 11. Evaluation Self-Check
- 
-| Criterion | Weight | Where to look |
-|---|---|---|
-| Technical | 40% | `backend/app/` — real AWS SDK integration (Transcribe, Polly, Bedrock, DynamoDB, S3), working mock-mode fallback, full voice pipeline |
-| Empathy / UX | 30% | "Khet Mitra" persona design (§3), custom-built frontend grounded in the subject matter rather than generic SaaS UI, follow-up questions that keep a conversation going rather than dead-ending |
-| AI / Prompt | 30% | §4 — guardrails, confidence floor, RAG grounding, structured output schema |
- 
----
-
----
 
 # Author
 ## 👨‍💻 Developed By
